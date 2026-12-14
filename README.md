@@ -1,39 +1,28 @@
-# Hi, I'm Çağrı 👋
+# Çağrı Doğan
 
-Software Engineering student (3rd year) at **Fırat University**, Türkiye.
-I'm interested in **cybersecurity** and **developer tools**, and I'm a participant in Türkiye's **Siber Vatan** cybersecurity program.
+Third-year Software Engineering student at Fırat University, Türkiye. I build security tools and small, finished products.
 
----
+## Projects
 
-## 🔹 Featured projects
+**Olta** · `Python` · security
+Watches Certificate Transparency logs in real time and catches newly registered domains that impersonate Turkish brands (e-Devlet, banks, PTT, couriers) the moment they get an HTTPS certificate. Scores each domain for lookalike tricks, visits it in a clean browser, takes a screenshot, classifies the page and shows everything on a live dashboard. Reads ~500 certificates per second from Let's Encrypt and Google logs. Source is private; demo on request.
 
-### [Disleksi-Web-Düzenleyici](https://github.com/Cagridgnn/Disleksi-Web-Duzenleyici)
-Chrome extension that makes web pages easier to read for people with dyslexia: dyslexia-friendly fonts, adjustable spacing, a full-page reading mode, and AI-powered text simplification (Gemini, with the user's own API key).
-`JavaScript` `Chrome Extension API`
+**[Dyslexia Mode](https://github.com/Cagridgnn/dyslexia-mode)** · `JavaScript` `Chrome MV3` `Gemini API`
+Chrome extension for dyslexic readers. One switch turns any page into a dyslexia-friendly reading view (OpenDyslexic, Lexend, adjustable size); right-click simplifies a selected paragraph with AI while keeping names, dates and numbers intact. The API key stays on a small serverless backend with origin checks, never in the extension. Submitted to the Chrome Web Store.
 
-### [MergenSec](https://github.com/Cagridgnn/MergenSec) — team project
-Vulnerability analysis and risk classification tool built by a student team.
-**My part:** the vulnerability-mapping module — mapping open ports to services, matching them to known CVEs, and classifying risk by CVSS score.
-`Python`
+**[FocusBar](https://github.com/Cagridgnn/PomoCommit)** · `Swift` `SwiftUI` `macOS`
+Native macOS menu bar Pomodoro timer with Shortcuts and Focus mode integration.
 
-### [SocketChatApp](https://github.com/Cagridgnn/SocketChatApp)
-Multi-client TCP chat: a server that broadcasts messages to every connected client, plus a desktop client.
-`C#` `.NET` `TCP/IP sockets`
+**[MergenSec](https://github.com/Cagridgnn/MergenSec)** · `Python` `asyncio` · team project
+Network vulnerability scanner. I built the module that maps open ports to services, matches them to CVE records from the NVD API and classifies risk by CVSS score.
 
----
+**[SocketChatApp](https://github.com/Cagridgnn/SocketChatApp)** · `C#` `.NET`
+Multi-client TCP chat server and desktop client.
 
-## 🛠️ Tech
+## Stack
 
-**Languages:** C# · Python · JavaScript · HTML/CSS
-**Tools:** .NET / Windows Forms · Chrome Extension API · Git & GitHub · Linux
+Python · JavaScript · Swift · C# / .NET · Git · Linux
 
----
+## Contact
 
-## 🎯 Currently
-
-- Learning offensive & defensive security through Siber Vatan
-- Building a security-focused CLI tool (coming soon)
-
----
-
-📫 **Contact:** [cagridgnn@icloud.com](mailto:cagridgnn@icloud.com)
+cagridgnn@icloud.com
