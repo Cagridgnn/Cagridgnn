@@ -1,6 +1,6 @@
 # Çağrı Doğan
 
-Third-year Software Engineering student at Fırat University, Türkiye. I build security tools and small, finished products.
+Third-year Software Engineering student at Fırat University, Türkiye.
 
 ## Projects
 
